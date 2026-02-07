@@ -1,0 +1,4 @@
+.zig-cache
+dlls
+wintun.dll
+zig-out
